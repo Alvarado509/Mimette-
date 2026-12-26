@@ -1,0 +1,6 @@
+{
+  "name": "Mimette",
+  "description": "Beautiful illustrated cookbooks, pictured step by step, made for your phone. Instant PDF editions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
